@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Farm.png"><img src="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Farm.png" alt="UK farm sustainability database" width="580"></a>
+</p>
+
 <h1 align="center">
 UK Farm Sustainability Database
 </h1>
